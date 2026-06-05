@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Smart Plant Doctor</string>
+    <string name="confidence_label">Confidence: %s</string>
+    <string name="scan_title">Scan Plant Leaf</string>
+    <string name="btn_camera">Camera</string>
+    <string name="btn_gallery">Gallery</string>
+    <string name="btn_analyze">Analyze Plant</string>
+    <string name="tagline">Your AI Powered Plant Assistant</string>
+    <string name="menu_scan">Scan Plant Leaf</string>
+    <string name="menu_scan_desc">Identify diseases instantly</string>
+    <string name="menu_chat">AI Chatbot</string>
+    <string name="menu_chat_desc">Ask any plant related question</string>
+    <string name="menu_history">History</string>
+    <string name="menu_history_desc">View your previous scans</string>
+    <string name="menu_garden">My Garden</string>
+    <string name="menu_garden_desc">Care reminders for your plants</string>
+    <string name="garden_title">My Garden</string>
+    <string name="add_plant">Add Plant</string>
+    <string name="plant_name_hint">Plant Name (e.g. Rose)</string>
+    <string name="water_reminder">Water every %d days</string>
+    <string name="no_plants">Your garden is empty. Add your first plant!</string>
+    <string name="content_desc_logo">App Logo</string>
+    <string name="result_title">Analysis Result</string>
+    <string name="treatment_label">Recommended Treatment</string>
+    <string name="treatment_placeholder">Based on the analysis, we recommend using a specialized fungicide spray and ensuring proper soil drainage to prevent further spread.</string>
+    <string name="btn_done">Back to Home</string>
+    <string name="chatbot_title">AI Plant Doctor</string>
+    <string name="chat_hint">Ask about your plant...</string>
+    <string name="history_title">Scan History</string>
+    <string name="history_empty">No scans yet. Start scanning your plants!</string>
+    <string name="confidence_score">Confidence Score</string>
+    <string name="ask_ai_doctor">Ask AI Doctor about this</string>
+</resources>
